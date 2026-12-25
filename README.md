@@ -20,6 +20,7 @@ Getting a simple answer from a spreadsheet often means filtering, writing formul
 
 ## 🔄 How It Works
 
+
 ```mermaid
 flowchart LR
     A[Chat message] --> B[AI Agent]
@@ -27,7 +28,9 @@ flowchart LR
     S[Simple Memory] -.-> B
     B -.-> G[Google Sheets: Get rows]
     B -.-> E[Gmail: Send message]
-     Node | Role |
+```
+
+| Node | Role |
 |---|---|
 | When chat message received | Starts the workflow from a chat message |
 | AI Agent | Plans the steps and calls tools |
@@ -35,7 +38,6 @@ flowchart LR
 | Simple Memory | Remembers recent conversation |
 | Get row(s) in sheet (Google Sheets) | Reads the sales data |
 | Send a message (Gmail) | Sends the email |
-
 ## 🛠️ Technologies Used
 
 - **n8n** (workflow automation, including its LangChain-based AI nodes)
